@@ -1,0 +1,63 @@
+/* CTA Wave */
+.cta-wave {
+  position: relative;
+  width: 100%;
+  height: 150px; /* Increased height */
+  overflow: hidden;
+  transform: rotate(180deg);
+  margin-top: -1px;
+  z-index: 1;
+}
+
+.cta-wave svg {
+  width: 100%;
+  height: 150px; /* Match container height */
+  min-width: 100%;
+  display: block;
+  transform: scaleY(1.5); /* Make the wave taller */
+  transform-origin: bottom;
+}
+
+.cta-wave path {
+  width: 100%;
+  height: 100%;
+  transform: scaleX(1.2); /* Slight horizontal stretch */
+  transform-origin: center;
+}
+
+/* Ensure full width on all screen sizes */
+.cta-section {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .cta-wave,
+  .cta-wave svg {
+    height: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cta-wave,
+  .cta-wave svg {
+    height: 110px;
+  }
+  
+  .cta-wave svg {
+    transform: scaleY(1.3);
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-wave,
+  .cta-wave svg {
+    height: 90px;
+  }
+  
+  .cta-wave svg {
+    transform: scaleY(1.2);
+  }
+}
